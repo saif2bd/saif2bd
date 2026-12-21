@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://saif2bd.github.io/MyPortfolio1/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://saif2bd.github.io/msi/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mohammad-saiful-islam-msi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:saiful.238161@gmail.com"><img src="https://img.shields.io/badge/Email-B83A2E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -92,7 +92,7 @@ I'm a final-year **Computer Science (Honours)** student at **Albukhary Internati
 
 | Repository | What it is |
 |---|---|
-| [MyPortfolio1](https://github.com/saif2bd/MyPortfolio1) | My portfolio and CV site, in React, TypeScript and Vite |
+| [msi](https://github.com/saif2bd/msi) | My portfolio and CV site, in React, TypeScript and Vite |
 | [mogule_28_repo](https://github.com/saif2bd/mogule_28_repo) | Random Forest pipeline that predicts HSC exam results from student data |
 | [Machine-Learning](https://github.com/saif2bd/Machine-Learning) | K-Nearest Neighbors written from scratch in Python, plus a K-Means notebook |
 
