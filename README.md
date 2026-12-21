@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://saif2bd.github.io/MyPortfolio1/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=Open+to+a+6-month+internship+from+March+2027;Co-author+of+2+MDPI+journal+papers;Best+Paper+%26+Presenter+Award%2C+2nd+Prize;Teaching+Assistant%2C+Database+Systems+%40+AIU;Building+dashboards%2C+ML+tools+and+web+apps" alt="Open to a 6-month internship from March 2027" /></a>
+  <a href="https://saif2bd.github.io/msi/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=14B8A6&center=true&vCenter=true&width=640&lines=Open+to+a+6-month+internship+from+March+2027;Co-author+of+2+MDPI+journal+papers;Best+Paper+%26+Presenter+Award%2C+2nd+Prize;Teaching+Assistant%2C+Database+Systems+%40+AIU;Building+dashboards%2C+ML+tools+and+web+apps" alt="Open to a 6-month internship from March 2027" /></a>
 </p>
 
 <p align="center">
